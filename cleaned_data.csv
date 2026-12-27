@@ -1,0 +1,81 @@
+Country Name,Country Code,Gini,UHC,IncomeGroup
+Argentina,ARG,42.4,80.0,Middle income
+Armenia,ARM,27.9,71.0,Middle income
+Austria,AUT,30.7,84.0,High income
+Belgium,BEL,26.6,85.0,High income
+Benin,BEN,34.4,37.0,Middle income
+Burkina Faso,BFA,37.4,45.0,Low income
+Bulgaria,BGR,39.0,72.0,High income
+Bosnia and Herzegovina,BIH,30.3,64.0,Middle income
+Bolivia,BOL,40.9,66.0,Middle income
+Brazil,BRA,52.9,84.0,Middle income
+Central African Republic,CAF,43.0,33.0,Low income
+Canada,CAN,31.1,92.0,High income
+Switzerland,CHE,33.8,86.0,High income
+China,CHN,35.8,84.0,Middle income
+Cote d'Ivoire,CIV,35.3,46.0,Middle income
+Cameroon,CMR,42.2,43.0,Middle income
+Colombia,COL,55.1,82.0,Middle income
+Costa Rica,CRI,48.7,84.0,High income
+Cyprus,CYP,31.3,75.0,High income
+Czechia,CZE,26.2,83.0,High income
+Germany,DEU,33.6,86.0,High income
+Denmark,DNK,28.3,85.0,High income
+Dominican Republic,DOM,38.5,78.0,Middle income
+Ecuador,ECU,45.8,78.0,Middle income
+"Egypt, Arab Rep.",EGY,28.5,71.0,Middle income
+Spain,ESP,33.9,84.0,High income
+Estonia,EST,31.8,79.0,High income
+Ethiopia,ETH,31.1,29.0,Low income
+Finland,FIN,27.7,86.0,High income
+France,FRA,31.5,82.0,High income
+United Kingdom,GBR,32.4,88.0,High income
+Georgia,GEO,34.2,70.0,Middle income
+Guinea-Bissau,GNB,33.4,44.0,Low income
+Greece,GRC,32.9,78.0,High income
+Croatia,HRV,28.9,76.0,High income
+Indonesia,IDN,35.5,66.0,Middle income
+Ireland,IRL,29.4,82.0,High income
+"Iran, Islamic Rep.",IRN,35.5,81.0,Middle income
+Israel,ISR,37.9,85.0,High income
+Italy,ITA,34.8,82.0,High income
+Jamaica,JAM,39.9,75.0,Middle income
+Kazakhstan,KAZ,29.2,84.0,Middle income
+Kenya,KEN,38.7,53.0,Middle income
+Kyrgyz Republic,KGZ,28.8,73.0,Middle income
+"Korea, Rep.",KOR,32.9,87.0,High income
+Lithuania,LTU,36.7,77.0,High income
+Luxembourg,LUX,32.7,83.0,High income
+Latvia,LVA,34.3,76.0,High income
+Moldova,MDA,25.7,70.0,Middle income
+Madagascar,MDG,36.8,34.0,Low income
+Mali,MLI,35.7,42.0,Low income
+Malta,MLT,31.6,82.0,High income
+Montenegro,MNE,34.3,69.0,Middle income
+Malaysia,MYS,40.7,79.0,Middle income
+Niger,NER,32.9,36.0,Low income
+Netherlands,NLD,25.7,85.0,High income
+Norway,NOR,29.1,88.0,High income
+Panama,PAN,50.9,83.0,High income
+Peru,PER,40.1,68.0,Middle income
+Philippines,PHL,40.7,68.0,Middle income
+Poland,POL,28.5,82.0,High income
+Portugal,PRT,34.6,83.0,High income
+Paraguay,PRY,42.9,79.0,Middle income
+Romania,ROU,33.9,76.0,High income
+Russian Federation,RUS,35.1,80.0,High income
+Senegal,SEN,36.2,48.0,Middle income
+El Salvador,SLV,39.0,78.0,Middle income
+Serbia,SRB,33.1,72.0,Middle income
+Slovak Republic,SVK,24.1,80.0,High income
+Slovenia,SVN,24.3,83.0,High income
+Sweden,SWE,29.8,85.0,High income
+Togo,TGO,37.9,38.0,Middle income
+Thailand,THA,34.9,82.0,Middle income
+Tajikistan,TJK,32.4,71.0,Middle income
+Tonga,TON,27.1,70.0,Middle income
+Tunisia,TUN,33.7,75.0,Middle income
+Turkiye,TUR,44.4,77.0,Middle income
+Uruguay,URY,40.8,83.0,High income
+United States,USA,39.7,87.0,High income
+Uzbekistan,UZB,32.9,79.0,Middle income
